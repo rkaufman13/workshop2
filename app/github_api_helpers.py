@@ -1,5 +1,6 @@
 import datetime
 import json
+import sys
 
 import requests
 from config import get_settings
@@ -29,7 +30,7 @@ def gh_get_request(s, url):
     response_status = response.status_code
     if response_status // 100 != 2:
         print(f"\n Error connecting to github: {response_status}")
-        exit()
+        sys.exit()
 
     json = response.json()
     links = response.links
@@ -45,15 +46,18 @@ def gh_get_request(s, url):
 
 
 def gh_post_request(s, url, data):
-    response = s.post(url, data)
-    response_status = response.status_code
-    if response_status // 100 != 2:
-        print(f"\n Error posting to github API: {response_status}")
-        exit()
+    try:
+        response = s.post(url, data)
+        response_status = response.status_code
+        if response_status // 100 != 2:
+            print(f"\n Error posting to github API: {response_status}")
+            sys.exit()
 
-    json = response.json()
+        json = response.json()
 
-    return json
+        return json
+    except Exception as e:
+        print(e)
 
 
 s = gh_sesh(GITHUB_USER, api_key)

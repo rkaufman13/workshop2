@@ -1,4 +1,5 @@
 import datetime
+import os
 
 RECIPE_TITLE = "{{title}}"
 RECIPE_SOURCE = "{{source_site}}"
@@ -23,8 +24,9 @@ def generate_and_encode_template(recipe, sender):
     instructions = recipe.get("instructions").replace("\n", "\n\n")
 
     description = recipe.get("description").replace(":", ".")
+    script_dir = os.path.dirname(__file__)
 
-    with open(TEMPLATE_FILE, "r") as template:
+    with open(os.path.join(script_dir, TEMPLATE_FILE), "r") as template:
         buffer = template.read()
         buffer = (
             buffer.replace(RECIPE_TITLE, recipe.get("title"))
