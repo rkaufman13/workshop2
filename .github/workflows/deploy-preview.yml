@@ -15,6 +15,8 @@ concurrency: preview-${{ github.ref }}
 jobs:
   deploy-preview:
     runs-on: ubuntu-latest
+    env: # $BUNDLE_GEMFILE must be set at the job level, so it is set for all steps
+      BUNDLE_GEMFILE: ${{ github.workspace }}/frontend/Gemfile
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -29,7 +31,7 @@ jobs:
       - name: Install and Build
         if: github.event.action != 'closed' # You might want to skip the build if the PR has been closed
         run: |
-          BUNDLE_GEMFILE='./frontend/Gemfile' bundle exec jekyll build
+          bundle exec jekyll build
 
       - name: Deploy preview
         uses: rossjrw/pr-preview-action@v1
