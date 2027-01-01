@@ -9,6 +9,7 @@ on:
       - synchronize
     paths:
       - "**.md"
+      - "**.markdown"
 
 concurrency: preview-${{ github.ref }}
 
@@ -33,7 +34,7 @@ jobs:
         run: |
           bundle exec jekyll build
 
-      - name: Deploy preview
-        uses: rossjrw/pr-preview-action@v1
-        with:
-          source-dir: ./frontend/_site
+      # - name: Deploy preview
+      #   uses: rossjrw/pr-preview-action@v1
+      #   with:
+      #     source-dir: ./_site
