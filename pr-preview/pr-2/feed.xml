@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="/feed.xml" rel="self" type="application/atom+xml" /><link href="/" rel="alternate" type="text/html" /><updated>2027-01-01T16:04:06+00:00</updated><id>/feed.xml</id><entry><title type="html">Toshikoshi Soba (New Year’s Eve Soba Noodle Soup)</title><link href="/2026/12/30/toshikoshi-soba-(new.html" rel="alternate" type="text/html" title="Toshikoshi Soba (New Year’s Eve Soba Noodle Soup)" /><published>2026-12-30T00:00:00+00:00</published><updated>2026-12-30T00:00:00+00:00</updated><id>/2026/12/30/toshikoshi-soba-(new</id><content type="html" xml:base="/2026/12/30/toshikoshi-soba-(new.html"><![CDATA[<h3 id="ingredients">Ingredients</h3>
+
+<ul>
+  <li>7 oz dried soba noodles (buckwheat noodles)</li>
+  <li>4 slices kamaboko (fish cake) (skip for vegetarian/vegan)</li>
+  <li>2 Tbsp dried wakame seaweed</li>
+  <li>1 green onion/scallion</li>
+  <li>shichimi togarashi (Japanese seven spice) (optional; for a spicy kick)</li>
+  <li>3 cups water (for vegan/vegetarian, you can skip katsuobushi or make Vegan Dashi)</li>
+  <li>1 piece kombu (dried kelp) (10 g; 4 x 4 inches, 10 x 10 cm per piece) 10</li>
+  <li>1 cup katsuobushi (dried bonito flakes) (skip for vegetarian/vegan)</li>
+  <li>1 Tbsp sake</li>
+  <li>2 Tbsp mirin</li>
+  <li>2 Tbsp usukuchi (light-colored) soy sauce (or regular soy sauce)</li>
+  <li>¼ tsp Diamond Crystal kosher salt (use half the volume or the same weight for table salt)</li>
+  <li>2⅓ cups water</li>
+  <li>⅓ cup mentsuyu (concentrated noodle soup base)</li>
+  <li>1 Tbsp mirin</li>
+</ul>
+
+<h3 id="instructions">Instructions</h3>
+
+<p>Before You Start</p>
+
+<p>Gather all the ingredients. Optional: For the best dashi flavor, soak 1 piece kombu (dried kelp) in 3 cups water overnight to make cold brew kombu dashi. If you don’t have time, start soaking the kombu as soon as you can.</p>
+
+<p>When you’re ready to prepare this dish, start bringing a big pot of water to a boil for the soba noodles.</p>
+
+<p>To Make the Soba Broth (from scratch)</p>
+
+<p>Add 1 piece kombu (dried kelp) and 3 cups water (or the cold-brew dashi with the kombu) to a medium saucepan. Slowly bring it to a boil over medium-low heat to extract the most flavor from the kombu. When it’s close to boiling, remove the kombu. Nami’s Tip: You can use the spent kombu to make furikake rice seasoning.</p>
+
+<p>Add 1 cup katsuobushi (dried bonito flakes) and simmer for 30 seconds. Turn off the heat and let the katsuobushi sink to the bottom of the saucepan. Let it steep for about 10 minutes. Meanwhile, prepare the toppings.</p>
+
+<p>Strain the dashi through a sieve into a measuring cup (or bowl), then put the dashi back into the saucepan.Nami’s Tip: Discard the spent katsuobushi or use it to make furikake rice seasoning.</p>
+
+<p>Add 1 Tbsp sake, 2 Tbsp mirin, 2 Tbsp usukuchi (light-colored) soy sauce (or regular soy sauce), and ¼ tsp Diamond Crystal kosher salt. Bring it to a simmer. Once boiling, remove from the heat, cover, and set aside.</p>
+
+<p>To Prepare the Toppings</p>
+
+<p>Rehydrate 2 Tbsp dried wakame seaweed in 1 cup water. Then, squeeze the water out and set aside. Thinly slice 1 green onion/scallion.</p>
+
+<p>Slide a knife under the kamaboko to detach it from the wooden board. Thinly cut 4 slices kamaboko (fish cake).</p>
+
+<p>To Cook the Soba Noodles</p>
+
+<p>In the pot of boiling water, cook 7 oz dried soba noodles (buckwheat noodles) according to the package instructions. You do not need to salt the water.</p>
+
+<p>Drain the soba noodles through a sieve and rinse them with your hands under cold water to get rid of the starch. Shake off the excess water and transfer to individual bowls.</p>
+
+<p>To Serve</p>
+
+<p>Pour the hot soup broth over the noodles. Top with kamaboko, wakame seaweed, and green onions. Sprinkle shichimi togarashi (Japanese seven spice), if you‘d like. Serve immediately and enjoy.</p>
+
+<p>To Make the Quick Soba Broth (with concentrated mentsuyu; optional)</p>
+
+<p>Follow your mentsuyu bottle instructions to make the broth.</p>
+
+<p>In a medium saucepan, combine 2⅓ cups water, ⅓ cup mentsuyu (concentrated noodle soup base), and 1 Tbsp mirin. Mix well. Bring it to a gentle simmer over medium heat. Cover with a lid and turn off the heat. The soba broth is ready to use.</p>]]></content><author><name></name></author><summary type="html"><![CDATA[Cross over into the New Year with the Japanese tradition of eating a piping hot bowl of soba noodle soup called Toshikoshi Soba. This simple Japanese noodle dish will melt away the hardship of the past year and welcome the new journey ahead!]]></summary></entry><entry><title type="html">Welcome to Jekyll!</title><link href="/frontend/jekyll/update/2026/11/26/welcome-to-jekyll.html" rel="alternate" type="text/html" title="Welcome to Jekyll!" /><published>2026-11-26T21:22:47+00:00</published><updated>2026-11-26T21:22:47+00:00</updated><id>/frontend/jekyll/update/2026/11/26/welcome-to-jekyll</id><content type="html" xml:base="/frontend/jekyll/update/2026/11/26/welcome-to-jekyll.html"><![CDATA[<p>You’ll find this post in your <code class="language-plaintext highlighter-rouge">_posts</code> directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run <code class="language-plaintext highlighter-rouge">jekyll serve</code>, which launches a web server and auto-regenerates your site when a file is updated.</p>
+
+<p>Jekyll requires blog post files to be named according to the following format:</p>
+
+<p><code class="language-plaintext highlighter-rouge">YEAR-MONTH-DAY-title.MARKUP</code></p>
+
+<p>Where <code class="language-plaintext highlighter-rouge">YEAR</code> is a four-digit number, <code class="language-plaintext highlighter-rouge">MONTH</code> and <code class="language-plaintext highlighter-rouge">DAY</code> are both two-digit numbers, and <code class="language-plaintext highlighter-rouge">MARKUP</code> is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.</p>
+
+<p>Jekyll also offers powerful support for code snippets:</p>
+
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="k">def</span> <span class="nf">print_hi</span><span class="p">(</span><span class="nb">name</span><span class="p">)</span>
+  <span class="nb">puts</span> <span class="s2">"Hi, </span><span class="si">#{</span><span class="nb">name</span><span class="si">}</span><span class="s2">"</span>
+<span class="k">end</span>
+<span class="n">print_hi</span><span class="p">(</span><span class="s1">'Tom'</span><span class="p">)</span>
+<span class="c1">#=&gt; prints 'Hi, Tom' to STDOUT.</span></code></pre></figure>
+
+<p>Check out the <a href="https://jekyllrb.com/docs/home">Jekyll docs</a> for more info on how to get the most out of Jekyll. File all bugs/feature requests at <a href="https://github.com/jekyll/jekyll">Jekyll’s GitHub repo</a>. If you have questions, you can ask them on <a href="https://talk.jekyllrb.com/">Jekyll Talk</a>.</p>]]></content><author><name></name></author><category term="frontend" /><category term="jekyll" /><category term="update" /><summary type="html"><![CDATA[You’ll find this post in your _posts directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run jekyll serve, which launches a web server and auto-regenerates your site when a file is updated.]]></summary></entry></feed>
